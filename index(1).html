@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071326">
+<title>KBDStars | One India. One Kabaddi Network.</title>
+<meta name="description" content="KBDStars connects Kabaddi players, teams, organisers and media creators across India.">
+<style>
+:root{--bg:#071326;--panel:#10213d;--blue:#1769d2;--red:#e63946;--white:#f7f9fc;--muted:#b8c5d8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--white);line-height:1.6}
+header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 7%;background:#0b1930;border-bottom:1px solid #243957;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:800;letter-spacing:1px}
+.brand img{width:54px;height:54px;object-fit:contain;background:#fff;border-radius:10px;padding:3px}
+.brand span{color:#65a8ff}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:var(--white);text-decoration:none;font-size:14px;font-weight:700}
+nav a:hover{color:#65a8ff}
+.hero{padding:76px 7% 68px;text-align:center;background:radial-gradient(ellipse at top,#173d70 0%,#0b1b35 48%,#071326 100%)}
+.logos{display:flex;justify-content:center;align-items:center;gap:24px;margin:0 auto 28px}
+.logos img{width:112px;height:112px;object-fit:contain;background:#fff;border-radius:18px;padding:7px;box-shadow:0 10px 35px #0006}
+.eyebrow{color:#80b7ff;font-weight:800;letter-spacing:3px;font-size:13px}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.08;margin:14px auto 18px;max-width:900px}
+h1 span{color:#67aaff}
+.hero p{max-width:720px;margin:0 auto;color:var(--muted);font-size:17px}
+.actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:800;font-size:14px;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.primary{background:var(--blue);color:white}
+.secondary{border:1px solid #7593bd;color:white;background:#142947}
+.red{background:var(--red);color:white}
+section{padding:64px 7%}
+.section-title{text-align:center;font-size:clamp(26px,4vw,36px);margin-bottom:12px}
+.section-sub{text-align:center;color:var(--muted);max-width:700px;margin:0 auto 34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:1100px;margin:auto}
+.card{background:linear-gradient(145deg,#142947,#0e1c34);border:1px solid #263e60;border-radius:14px;padding:25px}
+.card h3{font-size:19px;margin-bottom:9px;color:#80b7ff}
+.card p{color:var(--muted);font-size:14px}
+.brand-section{background:#0b1930}
+.brand-card{text-align:center}
+.brand-card img{width:100px;height:100px;object-fit:contain;background:#fff;border-radius:15px;padding:6px;margin-bottom:12px}
+.join{background:linear-gradient(135deg,#102b50,#0b1930);text-align:center}
+.join p{color:var(--muted);max-width:680px;margin:0 auto}
+footer{text-align:center;padding:28px 7%;background:#040b16;color:var(--muted);font-size:13px}
+footer strong{color:white}
+@media(max-width:600px){header{justify-content:center;text-align:center}nav{justify-content:center}.hero{padding-top:55px}.logos img{width:88px;height:88px}section{padding:48px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="kbdstars-logo.jpg" alt="KBDStars official logo"><span>KBDSTARS</span></div>
+  <nav>
+    <a href="#home">HOME</a><a href="#network">NETWORK</a><a href="#live">KBD LIVE</a><a href="#join">JOIN US</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="logos">
+    <img src="kbdstars-logo.jpg" alt="KBDStars official logo">
+    <img src="kbd-live-logo.jpg" alt="KBD LIVE official logo">
+  </div>
+  <div class="eyebrow">CONNECTING KABADDI ACROSS INDIA</div>
+  <h1>ONE INDIA.<br><span>ONE KABADDI NETWORK.</span></h1>
+  <p>A digital network connecting Kabaddi players, teams, organisers, media partners and creators on one platform.</p>
+  <div class="actions">
+    <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.anvistech.kbd_stars" target="_blank" rel="noopener">DOWNLOAD KBDSTARS APP</a>
+    <a class="btn red" href="https://wa.me/918530737516?text=Hello%2C%20I%20am%20interested%20in%20joining%20KBDStars.%20Please%20share%20the%20registration%20details." target="_blank" rel="noopener">JOIN OUR TEAM</a>
+  </div>
+</section>
+
+<section id="network">
+  <h2 class="section-title">A NETWORK FOR THE KABADDI COMMUNITY</h2>
+  <p class="section-sub">Bringing people who grow and promote Kabaddi together — from local grounds to a national network.</p>
+  <div class="grid">
+    <article class="card"><h3>Players & Teams</h3><p>Connect with the wider Kabaddi community and discover opportunities to participate.</p></article>
+    <article class="card"><h3>Tournament Organisers</h3><p>Build connections with organisers and help strengthen the Kabaddi ecosystem.</p></article>
+    <article class="card"><h3>Media Partners</h3><p>Connect channels, creators and media teams who cover Kabaddi events.</p></article>
+  </div>
+</section>
+
+<section class="brand-section" id="live">
+  <h2 class="section-title">KBD LIVE</h2>
+  <p class="section-sub">Kabaddi media, live coverage and match-day digital support.</p>
+  <div class="grid">
+    <article class="card brand-card"><img src="kbd-live-logo.jpg" alt="KBD LIVE official logo"><h3>LIVE COVERAGE</h3><p>Digital coverage for Kabaddi events and tournaments.</p></article>
+    <article class="card"><h3>LIVE SCORE & TIMING</h3><p>Scoring and timing support to help audiences follow the match.</p></article>
+    <article class="card"><h3>HIGHLIGHTS & MEDIA</h3><p>Match highlights, updates and content to promote Kabaddi.</p></article>
+  </div>
+</section>
+
+<section class="join" id="join">
+  <h2 class="section-title">JOIN THE KBDSTARS NETWORK</h2>
+  <p>Are you a player, organiser, Kabaddi media channel, live streaming team or content creator? Connect with us on WhatsApp to express your interest.</p>
+  <div class="actions">
+    <a class="btn red" href="https://wa.me/918530737516?text=Hello%2C%20I%20am%20interested%20in%20joining%20KBDStars.%20Please%20share%20the%20registration%20details." target="_blank" rel="noopener">JOIN OUR TEAM ON WHATSAPP</a>
+    <a class="btn secondary" href="https://whatsapp.com/channel/0029Vb8yoo665yDJLf1t4Q2I" target="_blank" rel="noopener">FOLLOW WHATSAPP CHANNEL</a>
+    <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.anvistech.kbd_stars" target="_blank" rel="noopener">OPEN KBDSTARS APP</a>
+  </div>
+</section>
+</main>
+<footer>
+  <strong>KBDStars | KBD LIVE</strong><br>
+  One India. One Kabaddi Network.<br>
+  Contact: +91 85307 37516<br>
+  © 2026 KBDStars. All Rights Reserved.
+</footer>
+</body>
+</html>
